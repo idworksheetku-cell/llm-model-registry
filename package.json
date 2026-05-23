@@ -1,0 +1,19 @@
+{
+  "name": "llm-model-registry",
+  "version": "1.0.0",
+  "description": "LLM model capabilities, pricing, and recommendations. 20+ models. Zero deps.",
+  "type": "module",
+  "main": "index.js",
+  "bin": {
+    "llm-models": "./cli.js"
+  },
+  "exports": {
+    ".": "./index.js"
+  },
+  "scripts": {
+    "test": "node --test test.js"
+  },
+  "keywords": ["llm", "model-registry", "pricing", "xiaomi", "zero-dependencies"],
+  "author": "hijrahassalam",
+  "license": "MIT"
+}
